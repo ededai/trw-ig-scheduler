@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   watch:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -55,3 +55,33 @@ jobs:
           else
             echo "No new posts detected."
           fi
+
+      - name: Alert Ed on Telegram if the watcher failed
+        if: failure()
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID:   ${{ secrets.TG_CHAT_ID }}
+          RUN_URL:      ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import os, sys, urllib.request, urllib.parse, json
+          token = (os.environ.get("TG_BOT_TOKEN") or "").strip()
+          chat  = (os.environ.get("TG_CHAT_ID")  or "").strip()
+          run_url = (os.environ.get("RUN_URL") or "").strip()
+          if not token or not chat:
+              print("::warning::No Telegram creds, cannot alert.")
+              sys.exit(1)
+          text = f"IGS blog watcher failed on GitHub. Run: {run_url}"
+          url = f"https://api.telegram.org/bot{token}/sendMessage"
+          data = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
+          try:
+              with urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=15) as r:
+                  resp = json.load(r)
+              if not resp.get("ok"):
+                  print("::warning::Telegram refused the alert.")
+                  sys.exit(2)
+          except Exception as e:
+              print(f"::warning::Telegram alert failed: {type(e).__name__}")
+              sys.exit(3)
+          print("Telegram failure alert sent.")
+          PY
