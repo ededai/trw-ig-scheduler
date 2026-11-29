@@ -709,9 +709,16 @@
       "title": "COE review: most respondents back the feebate, five bands preferred"
     },
     "exhaust-smoke-colour-singapore": {
-      "queued_at": "held 2026-11-28 audit-fixes stagger",
+      "queued_at": "skipped on Ed's instruction 29 Nov 2026 (no Instagram story for this post)",
       "queued_ids": [],
-      "title": "Blue, White, Black or Grey Exhaust Smoke: What Each Colour Means"
+      "title": "Blue, White, Black or Grey Exhaust Smoke: What Each Colour Means",
+      "skipped": true
+    },
+    "erp-rates-rise-at-two-locations-from-4-jan-2027-saturday-orchard-charges-may-ret": {
+      "queued_at": "skipped on Ed's instruction 29 Nov 2026 (no Instagram story for this post)",
+      "queued_ids": [],
+      "title": "ERP rates rise at two locations from 4 Jan 2027; Saturday Orchard charges may return",
+      "skipped": true
     }
   }
 }
