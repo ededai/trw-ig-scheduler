@@ -41,7 +41,7 @@ def load_queue() -> dict:
 
 def load_blog_posts() -> dict:
     data = json.loads(SEEN_FILE.read_text())
-    return data["posts"]  # slug -> {title, ...}
+    return {s: p for s, p in data["posts"].items() if not p.get("skipped")}  # slug -> {title, ...}; skipped posts never picked
 
 
 def free_igs_slots(start: date, days: int) -> list:
