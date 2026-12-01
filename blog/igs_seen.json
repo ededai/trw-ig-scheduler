@@ -719,6 +719,15 @@
       "queued_ids": [],
       "title": "ERP rates rise at two locations from 4 Jan 2027; Saturday Orchard charges may return",
       "skipped": true
+    },
+    "head-gasket-repair-singapore": {
+      "queued_at": "2026-12-01 18:48 SGT",
+      "queued_ids": [
+        "igs-head-gasket-repair-singapore-a-d1",
+        "igs-head-gasket-repair-singapore-b-d2",
+        "igs-head-gasket-repair-singapore-c-d3"
+      ],
+      "title": "Head Gasket Repair in Singapore: Signs, Tests and What the Job Involves"
     }
   }
 }
