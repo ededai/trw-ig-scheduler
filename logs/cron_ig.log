@@ -7555,3 +7555,4 @@ ERROR publishing: Media ID is not available
 [2026-12-03 23:42:36 +08] HEARTBEAT lag 1548 min (prev=2026-12-02T21:54:10.678875+08:00)
 [2026-12-03 23:42:36 +08] SKIP igs-head-gasket-repair-singapore-b-d2 — 12.7h past slot (max lag 12h)
 [2026-12-03 23:42:37 +08] run: no due posts
+[2026-12-03 23:49:49 +08] run: no due posts
