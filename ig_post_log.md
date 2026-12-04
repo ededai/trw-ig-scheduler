@@ -296,3 +296,4 @@ Append a row the instant any post goes live (per `feedback_verify_before_claimin
 | 2026-11-08 20:44 | Single | Up on the new floor. | https://www.instagram.com/p/DfeyQmBjcVy/ | Inside the Bay hook, Jimny on the new lift, Ed approved 8 Nov, post now. DELETED by Ed in the app 8 Nov about 21:30 SGT, replaced by the 4-slide carousel inside-the-bay-jimny-carousel-2026-11-08 |
 | 2026-11-08 21:40 | Carousel | The Jimny, up on the new floor. | https://www.instagram.com/p/Dfe49BNICVz/ | Inside the Bay, Jimny carousel sequence C (cover, mirror, essay, CTA), replaces deleted single, Ed 8 Nov |
 | 2026-12-02 15:30 | Single | (IGS — caption ignored by Meta API for stories) | 18148093642580186 | IGS A for blog: head-gasket-repair-singapore |
+| 2026-12-04 20:00 | Single | (IGS — caption ignored by Meta API for stories) | 18138014746672119 | IGS C for blog: head-gasket-repair-singapore |
