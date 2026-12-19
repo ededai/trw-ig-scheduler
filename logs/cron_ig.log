@@ -7713,3 +7713,5 @@ ERROR publishing: Media ID is not available
 [2026-12-19 23:28:31 +08] HEARTBEAT lag 310 min (prev=2026-12-19T18:18:26.511643+08:00)
 [2026-12-19 23:28:31 +08] run: no due posts
 [2026-12-19 23:30:41 +08] run: no due posts
+[2026-12-20 03:14:39 +08] HEARTBEAT lag 224 min (prev=2026-12-19T23:30:41.449155+08:00)
+[2026-12-20 03:14:39 +08] run: no due posts
