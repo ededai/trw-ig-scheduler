@@ -1,5 +1,42 @@
 {
-  "pending": [],
+  "pending": [
+    {
+      "id": "igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week-a-d1",
+      "slot_time_sgt": "2026-12-24T15:30",
+      "type": "story",
+      "caption_file": "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/caption.txt",
+      "image_paths": [
+        "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/igs_A.png"
+      ],
+      "notes": "IGS A for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week-b-d2",
+      "slot_time_sgt": "2026-12-25T11:00",
+      "type": "story",
+      "caption_file": "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/caption.txt",
+      "image_paths": [
+        "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/igs_B.png"
+      ],
+      "notes": "IGS B for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week-c-d3",
+      "slot_time_sgt": "2026-12-26T20:00",
+      "type": "story",
+      "caption_file": "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/caption.txt",
+      "image_paths": [
+        "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/igs_C.png"
+      ],
+      "notes": "IGS C for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week",
+      "status": "pending",
+      "attempts": 0
+    }
+  ],
   "posted": [
     {
       "id": "timing-belt-2026-04-25",
