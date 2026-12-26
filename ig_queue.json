@@ -1,18 +1,5 @@
 {
-  "pending": [
-    {
-      "id": "igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week-c-d3",
-      "slot_time_sgt": "2026-12-26T20:00",
-      "type": "story",
-      "caption_file": "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/caption.txt",
-      "image_paths": [
-        "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/igs_C.png"
-      ],
-      "notes": "IGS C for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week",
-      "status": "pending",
-      "attempts": 0
-    }
-  ],
+  "pending": [],
   "posted": [
     {
       "id": "timing-belt-2026-04-25",
@@ -4580,6 +4567,21 @@
       "posted_url": "18259470709309522",
       "posted_at": "2026-12-25 11:10 SGT",
       "post_id": "18259470709309522"
+    },
+    {
+      "id": "igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week-c-d3",
+      "slot_time_sgt": "2026-12-26T20:00",
+      "type": "story",
+      "caption_file": "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/caption.txt",
+      "image_paths": [
+        "assets/igs-coe-bidding-exercises-from-january-to-march-postponed-by-a-week/igs_C.png"
+      ],
+      "notes": "IGS C for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week",
+      "status": "posted",
+      "attempts": 0,
+      "posted_url": "18050164397836211",
+      "posted_at": "2026-12-26 20:10 SGT",
+      "post_id": "18050164397836211"
     }
   ],
   "failed": [

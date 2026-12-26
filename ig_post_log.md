@@ -299,3 +299,4 @@ Append a row the instant any post goes live (per `feedback_verify_before_claimin
 | 2026-12-04 20:00 | Single | (IGS — caption ignored by Meta API for stories) | 18138014746672119 | IGS C for blog: head-gasket-repair-singapore |
 | 2026-12-24 15:30 | Single | (IGS — caption ignored by Meta API for stories) | 18111961124627128 | IGS A for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week |
 | 2026-12-25 11:00 | Single | (IGS — caption ignored by Meta API for stories) | 18259470709309522 | IGS B for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week |
+| 2026-12-26 20:00 | Single | (IGS — caption ignored by Meta API for stories) | 18050164397836211 | IGS C for blog: coe-bidding-exercises-from-january-to-march-postponed-by-a-week |
