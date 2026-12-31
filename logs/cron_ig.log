@@ -9105,3 +9105,5 @@ ERROR publishing: Media ID is not available
 [2026-12-31 07:19:34 +08] run: no due posts
 [2026-12-31 07:35:18 +08] run: no due posts
 [2026-12-31 07:48:46 +08] run: no due posts
+[2026-12-31 08:20:15 +08] HEARTBEAT lag 31 min (prev=2026-12-31T07:48:46.979322+08:00)
+[2026-12-31 08:20:15 +08] run: no due posts
